@@ -18,6 +18,15 @@ The directory structure is as follows:
 --  2024_RightOnRig/\
 --  2025_Pamir_1/\
 --  2025_Pamir_2/
+- COLMAP_SVIn2_Trajectories\
+--  2024_LeftOnRig_Colmap.txt \
+--  2024_RightOnRig_Colmap.txt \
+--  2025_Pamir_1_Colmap.txt \
+--  2025_Pamir_2_Colmap.txt \
+--  2024_LeftOnRig_SVIn2.txt \
+--  2024_RightOnRig_SVIn2.txt \
+--  2025_Pamir_1_SVIn2.txt \
+--  2025_Pamir_2_SVIn2.txt 
 - WaterDepth\
 --  2024_Perdix.csv/\
 --  2025_1_Perdix.csv/\
